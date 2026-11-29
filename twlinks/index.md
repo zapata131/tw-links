@@ -2,12 +2,11 @@
 layout: default
 ---
 
-# 🔗 [Technical Writing links](/)
+# {% include icon.html name="link" %} [Technical Writing links](/)
 
-A simple page with useful resources for technical writers in the software
-industry.
+Resources for technical writers in software, picked by a working one.
 
-[Learn more about the project](/about.html).
+[About this list](/about.html)
 
 <nav class="section-nav" aria-label="Sections">
   <ul>
@@ -31,8 +30,9 @@ industry.
   code, like Markdown, Git, and code reviews.
 - [Diátaxis](https://diataxis.fr/): Daniele Procida's framework that splits
   documentation into four types: tutorials, how-to guides, reference, and
-  explanation. It's a useful way to think about docs, though I have my
-  reservations about how strictly people sometimes apply it.
+  explanation.
+  <span class="note">It's a useful way to think about docs, though I have my
+  reservations about how strictly people sometimes apply it.</span>
 - [GitHub Docs (Open Source Repo)](https://github.com/github/docs): The public
   repository for GitHub's docs. Useful if you want to see how a large team
   organizes content and docs-as-code workflows.
@@ -52,7 +52,8 @@ industry.
 
 - [Google developer documentation style guide](https://developers.google.com/style/):
   A complete style guide for technical writers. Highly suggested if you are a
-  solo writer or starting a technical writing team. (Don't reinvent the wheel.)
+  solo writer or starting a technical writing team.
+  <span class="note">Don't reinvent the wheel.</span>
 - [The Good Docs Project](https://www.thegooddocsproject.dev/): Templates and
   checklists for common types of technical documentation, like READMEs and API
   references.
@@ -113,9 +114,10 @@ industry.
   Etter. A follow-up to *Modern Technical Writing* about managing larger doc
   sets and working with AI.
 
-> *Note: To learn more about some of these books, you can read the
-> [Three books to boost your technical writing career](https://bufferbuffer.com/three-books-to-boost-your-technical-writing-career/)
-> post.*
+To learn more about some of these books, read the
+[Three books to boost your technical writing career](https://bufferbuffer.com/three-books-to-boost-your-technical-writing-career/)
+post.
+{: .note}
 
 ### APIs and UX writing
 
@@ -175,8 +177,8 @@ industry.
   technical writing.
 - [Write inclusive, people-first language about AI](https://www.youtube.com/watch?v=wH3H8ko43gM):
   By Alexandra Klepper for Write the Docs. About writing clearly and inclusively
-  when describing AI features. (Alexandra is my coworker, and she is really
-  nice.)
+  when describing AI features.
+  <span class="note">Alexandra is my coworker, and she is really nice.</span>
 - [Proving and improving the value of your docs](https://www.youtube.com/watch?v=4PuZV1j5M0E):
   By Tal Gluck for Write the Docs. About picking documentation metrics that are
   useful to leadership and help you improve your docs.

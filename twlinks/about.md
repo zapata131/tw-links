@@ -4,11 +4,9 @@ title: About
 url: /about
 ---
 
-# 🔗 [Technical Writing links](/)
+# {% include icon.html name="link" %} [Technical Writing links](/)
 
 ## About
-
-Hello! 👋
 
 This is a side project by me, **José Luis Zapata**. I'm a technical writer that
 wants to share interesting resources and wanted to learn a bit about Jekyll.
