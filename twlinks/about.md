@@ -1,6 +1,9 @@
 ---
 layout: default
 title: About
+description: >-
+  Who maintains Technical Writing Links, why the list exists, and how to
+  suggest a resource.
 url: /about
 ---
 
