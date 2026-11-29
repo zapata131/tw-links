@@ -7,7 +7,7 @@ description: >-
 url: /about
 ---
 
-# {% include icon.html name="link" %} [Technical Writing links](/)
+# {% include icon.html name="link" %} [Technical Writing Links](/)
 
 ## About
 
