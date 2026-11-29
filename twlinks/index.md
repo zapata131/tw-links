@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# {% include icon.html name="link" %} [Technical Writing links](/)
+# {% include icon.html name="link" %} [Technical Writing Links](/)
 
 Resources for technical writers in software, picked by a working one.
 
@@ -23,7 +23,7 @@ Resources for technical writers in software, picked by a working one.
 
 ---
 
-## {% include icon.html name="guides" %} Guides & Case Studies {#guides}
+## {% include icon.html name="guides" %} Guides and case studies {#guides}
 
 - [Docs as Code (Write the Docs Guide)](https://www.writethedocs.org/guide/docs-as-code/):
   A guide to writing and managing docs with the same tools developers use for
@@ -48,7 +48,7 @@ Resources for technical writers in software, picked by a working one.
 - [OpenAPI Learning Portal](https://learn.openapis.org/): The official guide
   from the OpenAPI Initiative on how to read and write OpenAPI specifications.
 
-## {% include icon.html name="tools" %} Tools & Reference {#tools}
+## {% include icon.html name="tools" %} Tools and reference {#tools}
 
 - [Google developer documentation style guide](https://developers.google.com/style/):
   A complete style guide for technical writers. Highly suggested if you are a
@@ -185,7 +185,7 @@ post.
 - [Write the Docs YouTube Channel](https://www.youtube.com/@writethedocs):
   Recordings of talks from Write the Docs conferences around the world.
 
-## {% include icon.html name="communities" %} Communities & Conferences {#communities}
+## {% include icon.html name="communities" %} Communities and conferences {#communities}
 
 - [Write the Docs](https://www.writethedocs.org/): "A global community of people
   who care about documentation." They organize annual conferences in Portland,

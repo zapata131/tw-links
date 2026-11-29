@@ -123,7 +123,7 @@ The icons come from [Lucide](https://lucide.dev) (ISC license) and are defined
 in `twlinks/_includes/icon.html`. A heading looks like this:
 
 ```markdown
-## {% include icon.html name="guides" %} Guides & Case Studies {#guides}
+## {% include icon.html name="guides" %} Guides and case studies {#guides}
 ```
 
 The available names are `guides`, `tools`, `courses`, `books`, `blogs`,

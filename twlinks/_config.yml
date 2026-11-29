@@ -30,4 +30,4 @@ defaults:
         path: /assets/social-preview.png
         width: 1200
         height: 630
-        alt: "Technical Writing links: resources for technical writers in software"
+        alt: "Technical Writing Links: resources for technical writers in software"
