@@ -5,12 +5,43 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
+  <script>
+    // Apply a saved theme before first paint. Must stay inline, right after the meta.
+    try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem("color-scheme") ?? "light dark"; } catch {}
+  </script>
   {% seo %}
   <link rel="stylesheet" href="/css/main.css">
 {% include head.html %}
 </head>
 <body>
   <div class="container">
+    <button class="theme-toggle" type="button" hidden>
+      <span class="to-dark">{% include icon.html name="moon" %}<span class="visually-hidden">Switch to dark theme</span></span>
+      <span class="to-light">{% include icon.html name="sun" %}<span class="visually-hidden">Switch to light theme</span></span>
+    </button>
+    <script>
+      {
+        const meta = document.querySelector('meta[name="color-scheme"]');
+        const button = document.querySelector(".theme-toggle");
+        button.hidden = false; // useless without JS, so it ships hidden
+        button.addEventListener("click", () => {
+          const system = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          const shown = meta.content === "light" || meta.content === "dark" ? meta.content : system;
+          const target = shown === "dark" ? "light" : "dark";
+          // Switching back to the system's scheme clears the override, so the site follows the system again.
+          const saved = target === system ? null : target;
+          meta.content = saved ?? "light dark";
+          try {
+            if (saved) localStorage.setItem("color-scheme", saved);
+            else localStorage.removeItem("color-scheme");
+          } catch {}
+        });
+        // Keep other open tabs in sync.
+        addEventListener("storage", (e) => {
+          if (e.key === "color-scheme") meta.content = e.newValue ?? "light dark";
+        });
+      }
+    </script>
     {{ content }}
 {% include scripts.html %}
   </div>
