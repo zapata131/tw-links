@@ -1,7 +1,15 @@
 # Site settings
 title: Technical Writing Links
 tag_text: Technical Writing Links
-description: A simple page with useful resources for Technical Writers.
+tagline: Curated resources for technical writers
+description: >-
+  A curated list of technical writing resources: style guides, docs-as-code
+  tools, courses, books, blogs, podcasts, videos, and communities for
+  technical writers in software.
+lang: en
+author:
+  name: José Luis Zapata
+  url: https://zapata131.com
 # baseurl: "/blog" # the subpath of your site, e.g. /blog
 url: "https://technicalwriting.link" # the base hostname & protocol for your site
 
@@ -12,3 +20,14 @@ plugins:
 markdown: kramdown
 sass:
   style: compressed
+
+# Social preview image, used by jekyll-seo-tag for every page
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/social-preview.png
+        width: 1200
+        height: 630
+        alt: "Technical Writing links: resources for technical writers in software"
